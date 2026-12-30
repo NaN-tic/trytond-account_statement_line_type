@@ -33,3 +33,7 @@ msgstr "Tipus de línia d'extracte"
 msgctxt "model:ir.ui.menu,name:menu_statement_line_type"
 msgid "Statement Line Types"
 msgstr "Tipus de línia d'extracte"
+
+msgctxt "model:account.statement.line.type,string:"
+msgid "Account Statement Line Type"
+msgstr "Tipus de línia d'extracte"
